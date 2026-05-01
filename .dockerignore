@@ -1,0 +1,9 @@
+models/bert-intent/
+models/bert-intent-v2/
+data/
+logs/
+venv/
+__pycache__/
+*.pyc
+*.pem
+training/
